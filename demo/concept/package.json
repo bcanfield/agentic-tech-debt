@@ -11,8 +11,8 @@
     "encode": "bash tools/encode.sh"
   },
   "dependencies": {
-    "@fontsource/inter": "^5.2.8",
-    "@fontsource/jetbrains-mono": "^5.2.8",
+    "@fontsource/inter": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
     "@motion-canvas/2d": "3.17.2",
     "@motion-canvas/core": "3.17.2"
   },
